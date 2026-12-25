@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Regression: predict a booking's price",
+  "description": "Train a linear regression that predicts the price per night of invented hotel bookings, measure it against a no-model baseline with mean absolute error and R squared, and read what each feature adds to the price.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement baseline_predictions, mean_absolute_error, r_squared and price_effects in main.py, then run the tests."
+}
