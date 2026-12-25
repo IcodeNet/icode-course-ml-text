@@ -16,7 +16,7 @@ Lessons 6-8   text: names in emails, feelings in reviews, faithful summaries
 Lesson 9      a classic model or a language model?
 ```
 
-Lessons 1 to 3 are written. Lessons 4 to 9 are planned.
+Lesson 1 is written. Lessons 2 to 9 are planned.
 
 **What you need to know first:** simple Python (functions, lists, dictionaries and loops). You need no machine learning and no statistics beyond an average: each lesson explains the ideas it uses, and the libraries do the heavy lifting.
 

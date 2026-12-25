@@ -6,7 +6,7 @@ Many useful questions about a business are not for a large language model at all
 
 **Who it is for:** developers who can read simple Python and want the classic machine learning that sits beside language models in real AI products. You need no machine learning and no statistics beyond an average.
 
-**Free and offline.** There is no account, no API key and no charge. Lessons 1 to 3 use [scikit-learn](https://scikit-learn.org/stable/), a free Python library for classic machine learning, on small datasets that the course generates in code, and need no model download. Every booking is invented, so no row describes a real hotel or person.
+**Free and offline.** There is no account, no API key and no charge. The written lessons use [scikit-learn](https://scikit-learn.org/stable/), a free Python library for classic machine learning, on small datasets that the course generates in code, and need no model download. Every booking is invented, so no row describes a real hotel or person.
 
 Every lesson connects a concept, the theory with links to official sources, check questions with explained answers, and a coding task with tests, in [Icode Workshop](https://github.com/IcodeNet/Icode-workshop), the course engine.
 
