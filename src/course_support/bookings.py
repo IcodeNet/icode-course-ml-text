@@ -136,7 +136,7 @@ def make_bookings(n: int = 2000, seed: int = 7) -> Bookings:
     price_per_night = np.round(price, 2)
 
     # Cancelling: bookings made far ahead are cancelled more often (plans change), and high-season bookings a little
-    # more. The numbers set the log-odds, the scale that logistic regression uses; about one booking in four cancels.
+    # more. The numbers set the log-odds, the scale that logistic regression uses; about one booking in five cancels.
     log_odds = -2.0 + 0.012 * lead_time_days + 0.5 * (season == "high") - 0.4 * business
     cancelled = (rng.random(n) < 1.0 / (1.0 + np.exp(-log_odds))).astype(int)
 
