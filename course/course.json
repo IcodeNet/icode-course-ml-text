@@ -43,6 +43,27 @@
           "steps": [
             "01"
           ]
+        },
+        {
+          "id": "classification",
+          "title": "Classification and its metrics",
+          "steps": [
+            "02"
+          ]
+        },
+        {
+          "id": "clustering",
+          "title": "Clustering guests into groups",
+          "steps": [
+            "03"
+          ]
+        },
+        {
+          "id": "module-recap",
+          "title": "Recap: what we learned",
+          "steps": [
+            "10"
+          ]
         }
       ]
     }

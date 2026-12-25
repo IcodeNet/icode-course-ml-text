@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Classification and its metrics",
+  "description": "Train a model that predicts which invented hotel bookings will be cancelled, then measure it honestly: a confusion matrix, accuracy, precision, recall and F1 written by hand, and the effect of moving the decision threshold.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement decisions_at, confusion_counts, accuracy, precision, recall and f1 in main.py, then run the tests."
+}

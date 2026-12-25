@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "title": "Clustering guests into groups",
+  "description": "Find groups of similar guests in invented hotel bookings with k-means, see why features must be scaled first, profile and name each group, and compare a chosen number of groups with the silhouette score.",
+  "runtime": "python",
+  "entry": "main.py",
+  "task": "Implement standardise, fit_clusters, cluster_sizes, profiles and silhouette_by_k in main.py, then run the tests."
+}
