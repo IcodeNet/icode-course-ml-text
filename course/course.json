@@ -30,6 +30,13 @@
           "steps": [
             "00"
           ]
+        },
+        {
+          "id": "module-recap",
+          "title": "Recap: what we learned",
+          "steps": [
+            "04"
+          ]
         }
       ]
     },
@@ -41,28 +48,28 @@
           "id": "regression",
           "title": "Regression: predict a booking's price",
           "steps": [
-            "01"
+            "11"
           ]
         },
         {
           "id": "classification",
           "title": "Classification and its metrics",
           "steps": [
-            "02"
+            "12"
           ]
         },
         {
           "id": "clustering",
           "title": "Clustering guests into groups",
           "steps": [
-            "03"
+            "13"
           ]
         },
         {
           "id": "module-recap",
           "title": "Recap: what we learned",
           "steps": [
-            "10"
+            "14"
           ]
         }
       ]
