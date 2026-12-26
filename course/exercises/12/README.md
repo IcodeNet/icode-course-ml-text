@@ -8,9 +8,9 @@ Measuring a classifier is where most mistakes happen. A model that never predict
 
 ## Theory
 
-**The data and the label.** The bookings are lesson 1's: 1,400 to train on and 600 to test. The label is `cancelled`: 1 for a cancelled booking and 0 for one that went ahead. In the test set, 117 of the 600 bookings (19.5%) are cancelled. A label that is much rarer than the other is called **imbalanced**, and it is the usual case: fraud, faults and cancellations are all rarer than their opposites.
+**The data and the label.** The bookings are step 1.1's: 1,400 to train on and 600 to test. The label is `cancelled`: 1 for a cancelled booking and 0 for one that went ahead. In the test set, 117 of the 600 bookings (19.5%) are cancelled. A label that is much rarer than the other is called **imbalanced**, and it is the usual case: fraud, faults and cancellations are all rarer than their opposites.
 
-**The model gives a probability.** [Logistic regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) works like lesson 1's linear model, a weighted sum of the features, and then squeezes the sum into a number between 0 and 1: the **probability** that the booking is cancelled. `train_model` puts a `StandardScaler` in front, which rescales every feature to the same range so that days ahead (up to hundreds) do not drown out the one-hot columns (0 or 1). `model.predict_proba(X)` returns two columns, the probabilities of label 0 and of label 1, and `[:, 1]` takes the second.
+**The model gives a probability.** [Logistic regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) works like step 1.1's linear model, a weighted sum of the features, and then squeezes the sum into a number between 0 and 1: the **probability** that the booking is cancelled. `train_model` puts a `StandardScaler` in front, which rescales every feature to the same range so that days ahead (up to hundreds) do not drown out the one-hot columns (0 or 1). `model.predict_proba(X)` returns two columns, the probabilities of label 0 and of label 1, and `[:, 1]` takes the second.
 
 **The threshold turns a probability into a decision.** The hotel needs a yes or no, so it picks a **threshold**: say "cancelled" when the probability is at least the threshold. `THRESHOLD = 0.5` means "more likely than not". It is a choice, and this lesson tries a second one, `LOWER_THRESHOLD = 0.3`, because missing a cancellation (an empty room) costs the hotel more than a wrong warning (a reminder email to a guest who was coming anyway).
 
@@ -104,7 +104,7 @@ The tests compare your measures with scikit-learn's own. Press **Run tests**, an
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/02
+cd .workshop/tracks/python/playgrounds/12
 python main.py
 ```
 
@@ -112,4 +112,4 @@ python main.py
 
 ## Recap and next
 
-You trained a classifier, counted its four outcomes, and measured it with accuracy, precision, recall and F1 against a baseline that accuracy alone would have praised. You saw that the threshold is a business choice. **Next:** lesson 3 has no labels at all: it finds groups of similar guests with clustering.
+You trained a classifier, counted its four outcomes, and measured it with accuracy, precision, recall and F1 against a baseline that accuracy alone would have praised. You saw that the threshold is a business choice. **Next:** step 1.3 has no labels at all: it finds groups of similar guests with clustering.

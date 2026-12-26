@@ -10,7 +10,7 @@ This lesson trains the simplest regression model, a straight-line one, and asks 
 
 **The data.** `course_support/bookings.py` makes 2,000 invented bookings with a fixed seed, so everyone gets the same rows. Each booking has five facts: `lead_time_days` (how many days ahead it was made), `nights`, `guests`, `room_type` ("standard", "deluxe" or "suite") and `season` ("low", "shoulder" or "high"). It also has the answer this lesson predicts, `price_per_night` in pounds. `split` keeps 600 bookings (30%) back as the test set and trains on the other 1,400.
 
-**Words become numbers.** A model works on numbers, and "deluxe" is a word. `Bookings.features()` turns each word column into **one-hot** columns: `room_deluxe` is 1 for a deluxe room and 0 otherwise, and `room_suite` is 1 for a suite. A standard room has 0 in both, so it is the starting point that the others are compared with. Season works the same way. That gives seven numeric features, listed in `FEATURES`. Lesson 4 covers preparing features in depth.
+**Words become numbers.** A model works on numbers, and "deluxe" is a word. `Bookings.features()` turns each word column into **one-hot** columns: `room_deluxe` is 1 for a deluxe room and 0 otherwise, and `room_suite` is 1 for a suite. A standard room has 0 in both, so it is the starting point that the others are compared with. Season works the same way. That gives seven numeric features, listed in `FEATURES`. Step 2.1 covers preparing features in depth.
 
 **Linear regression.** A [linear regression](https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares) predicts the price as a starting amount plus a fixed amount for each unit of each feature:
 
@@ -106,7 +106,7 @@ The tests compare your two measures with scikit-learn's own, so you know that yo
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/01
+cd .workshop/tracks/python/playgrounds/11
 python main.py
 ```
 
@@ -114,4 +114,4 @@ The baseline guesses about £145 for every booking and is off by about £42 on a
 
 ## Recap and next
 
-You trained a regression model, measured it against a no-model baseline with MAE and R², and read its coefficients as pounds per unit. **Next:** lesson 2 predicts a label, cancelled or not, and shows why accuracy alone can make a useless model look good.
+You trained a regression model, measured it against a no-model baseline with MAE and R², and read its coefficients as pounds per unit. **Next:** step 1.2 predicts a label, cancelled or not, and shows why accuracy alone can make a useless model look good.

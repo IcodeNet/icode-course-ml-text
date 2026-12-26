@@ -2,7 +2,7 @@
 
 ## Concept
 
-Harbour View Hotel's marketing team wants to send different offers to different kinds of guest. Nobody has ever written down what kind of guest each booking is, so there is no label to learn from, and lessons 1 and 2 cannot help. **Clustering** looks for groups of bookings that are alike, with no answers given. It is **unsupervised** learning.
+Harbour View Hotel's marketing team wants to send different offers to different kinds of guest. Nobody has ever written down what kind of guest each booking is, so there is no label to learn from, and steps 1.1 and 1.2 cannot help. **Clustering** looks for groups of bookings that are alike, with no answers given. It is **unsupervised** learning.
 
 The model can find groups, and only a person can say what they mean. This lesson finds the groups, describes each one in plain numbers so that the team can name it, and shows the two decisions that change the answer most: how the features are scaled, and how many groups to ask for.
 
@@ -88,7 +88,7 @@ Press **Run tests**, and use **Compare** when you are stuck. The tests take a fe
 
 ```sh
 source .venv/bin/activate
-cd .workshop/tracks/python/playgrounds/03
+cd .workshop/tracks/python/playgrounds/13
 python main.py
 ```
 
@@ -96,4 +96,4 @@ Without scaling, one group holds 1,518 of the 2,000 bookings and agreement with 
 
 ## Recap and next
 
-You found groups with no labels, saw that scaling decides what "alike" means, turned groups into readable profiles, and compared a chosen k with the silhouette score. **Next:** the recap goes back over Module 1, and lesson 4 shows how preparing features carelessly can make a test lie.
+You found groups with no labels, saw that scaling decides what "alike" means, turned groups into readable profiles, and compared a chosen k with the silhouette score. **Next:** the recap goes back over Module 1, and step 2.1 shows how preparing features carelessly can make a test lie.

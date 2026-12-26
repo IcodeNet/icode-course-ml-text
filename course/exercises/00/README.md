@@ -9,14 +9,14 @@ Many useful questions about a business are not for a large language model at all
 **How it runs.** The examples follow an invented hotel, called Harbour View Hotel, and its bookings. Every booking is made up by a program with a fixed seed (the starting number of a random-number generator, so everyone gets the same rows), and no row describes a real hotel or person. Everything runs on your own computer, offline and at no cost, with [scikit-learn](https://scikit-learn.org/stable/), a free Python library for classic machine learning, and [numpy](https://numpy.org/doc/stable/), the library it uses for arrays of numbers.
 
 ```text
-Start here    questions, and the kind of task that answers each one
-Lessons 1-3   learning from a table: regression, classification, clustering
-Lessons 4-5   from notebook to service: feature preparation and leakage, a small API
-Lessons 6-8   text: names in emails, feelings in reviews, faithful summaries
-Lesson 9      a classic model or a language model?
+Module 0      start here: questions, and the kind of task that answers each one
+Module 1      learning from a table: regression, classification, clustering
+Module 2      from notebook to service: feature preparation and leakage, a small API
+Module 3      text: names in emails, feelings in reviews, faithful summaries,
+              and a classic model or a language model?
 ```
 
-Lessons 1 to 3 are written. Lessons 4 to 9 are planned.
+Modules 0 and 1 are written. Modules 2 and 3 are planned.
 
 **What you need to know first:** simple Python (functions, lists, dictionaries and loops). You need no machine learning and no statistics beyond an average: each lesson explains the ideas it uses, and the libraries do the heavy lifting.
 
@@ -39,9 +39,9 @@ Lessons 1 to 3 are written. Lessons 4 to 9 are planned.
 
 **Two ways to learn.** Regression and classification are **supervised** learning: every training example comes with its label, as if a supervisor had marked the answers. Clustering is **unsupervised**: there are no answers, and the model looks for examples that are alike. The first question to ask about any task is therefore what its answer looks like: a number, one of a few labels, or groups that nobody has named yet.
 
-**Training and testing.** A model is only useful if it works on bookings it has not seen. So every lesson keeps some rows back: it trains on about 70% of the bookings (the **training set**) and measures on the other 30% (the **test set**). A model that is excellent on its training set and poor on its test set has learnt the examples by heart, which is called **overfitting**. Lesson 4 shows how a test can still fool you, through **leakage**: information from the answer sneaking into the features.
+**Training and testing.** A model is only useful if it works on bookings it has not seen. So every lesson keeps some rows back: it trains on about 70% of the bookings (the **training set**) and measures on the other 30% (the **test set**). A model that is excellent on its training set and poor on its test set has learnt the examples by heart, which is called **overfitting**. Step 2.1 shows how a test can still fool you, through **leakage**: information from the answer sneaking into the features.
 
-**Text is data too.** Lessons 6 to 8 work on invented emails and reviews. **Named entity recognition** (NER) finds names, places and dates in text. **Sentiment analysis** labels a text as positive or negative, which is classification on words. A **summary** shortens a text, and a **faithfulness check** tests that the summary says nothing the source does not. Each of these is either a classic model or a language model, and lesson 9 compares them on cost, speed and accuracy.
+**Text is data too.** Steps 3.1 to 3.3 work on invented emails and reviews. **Named entity recognition** (NER) finds names, places and dates in text. **Sentiment analysis** labels a text as positive or negative, which is classification on words. A **summary** shortens a text, and a **faithfulness check** tests that the summary says nothing the source does not. Each of these is either a classic model or a language model, and step 3.4 compares them on cost, speed and accuracy.
 
 **Where this course fits.** An AI engineer builds products on top of models, and the right model is often not the biggest one. This course sits on the path to becoming an AI engineer:
 
@@ -67,7 +67,7 @@ options:
 answer: Classification, because the answer is one of two labels
 explanation: >-
   The answer is "cancelled" or "not cancelled", one of a few labels, so it is classification. A model may give a
-  probability on the way, and the decision is still a label. Lesson 2 builds it.
+  probability on the way, and the decision is still a label. Step 1.2 builds it.
 ```
 
 ```question
@@ -80,7 +80,7 @@ options:
 answer: What price per night will this booking pay?
 explanation: >-
   A price is a number on a continuous scale, so predicting it is regression. The review question is
-  classification on text, and the kinds of guest are clustering. Lesson 1 predicts the price.
+  classification on text, and the kinds of guest are clustering. Step 1.1 predicts the price.
 ```
 
 ```question
@@ -103,7 +103,7 @@ answer: Supervised learning trains on examples that each come with the right ans
 explanation: >-
   Regression and classification are supervised: they need a label for every training row. Clustering is
   unsupervised: nobody says which group a booking belongs to, so the groups still need a person to name and judge
-  them. Lesson 3 does exactly that.
+  them. Step 1.3 does exactly that.
 ```
 
 ## Hands-on
@@ -123,8 +123,8 @@ cd .workshop/tracks/python/playgrounds/00
 python main.py
 ```
 
-On Windows, activate with `.venv\Scripts\activate`. Two questions are regression, two are classification and one is clustering. **Experiment:** add the question `"Will this guest leave a positive review?"` to `QUESTIONS` with the answer `"one of a few labels"` and run it again. It is classification, on text this time, and lesson 7 builds it.
+On Windows, activate with `.venv\Scripts\activate`. Two questions are regression, two are classification and one is clustering. **Experiment:** add the question `"Will this guest leave a positive review?"` to `QUESTIONS` with the answer `"one of a few labels"` and run it again. It is classification, on text this time, and step 3.2 builds it.
 
 ## Recap and next
 
-You know the goal of the course, the six terms and where it sits on the path, and you can tell from the shape of an answer which kind of task a question needs. **Next:** lesson 1 answers the first question, the price per night, with a regression model, and measures it against a simple baseline.
+You know the goal of the course, the six terms and where it sits on the path, and you can tell from the shape of an answer which kind of task a question needs. **Next:** the Module 0 recap, then step 1.1, which answers the first question, the price per night, with a regression model, and measures it against a simple baseline.

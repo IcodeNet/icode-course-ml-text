@@ -1,4 +1,4 @@
-"""Lesson 2: predict which of Harbour View Hotel's bookings will be cancelled, and measure the model honestly.
+"""Step 1.2: predict which of Harbour View Hotel's bookings will be cancelled, and measure the model honestly.
 
 Run it with `python main.py`. Every booking is invented (see course_support/bookings.py).
 """

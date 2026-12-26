@@ -1,4 +1,4 @@
-"""Lesson 3: find groups of similar guests in Harbour View Hotel's bookings, with no labels at all.
+"""Step 1.3: find groups of similar guests in Harbour View Hotel's bookings, with no labels at all.
 
 Run it with `python main.py`. Every booking is invented (see course_support/bookings.py).
 """

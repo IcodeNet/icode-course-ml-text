@@ -1,4 +1,4 @@
-"""Lesson 1: predict the price per night of Harbour View Hotel's bookings with a regression model.
+"""Step 1.1: predict the price per night of Harbour View Hotel's bookings with a regression model.
 
 Run it with `python main.py`. Every booking is invented (see course_support/bookings.py).
 """

@@ -1,4 +1,4 @@
-"""Tests for lesson 3. They use small hand-made arrays and the invented bookings only."""
+"""Tests for step 1.3. They use small hand-made arrays and the invented bookings only."""
 
 import numpy as np
 import pytest

@@ -10,7 +10,7 @@ booking. Its guests come in three kinds, which the hotel never writes down:
 - ``short break``: two guests, booked a few weeks ahead, staying two or three nights;
 - ``family``: three or four guests, booked months ahead, staying a week, often in summer.
 
-The dataset keeps that hidden kind in ``segment`` so that lesson 3 can check whether clustering finds it. No model is
+The dataset keeps that hidden kind in ``segment`` so that step 1.3 can check whether clustering finds it. No model is
 ever trained on it.
 """
 
@@ -39,7 +39,7 @@ FEATURES = (
 SEGMENT_SHARES = (0.40, 0.35, 0.25)
 
 # The price list behind `price_per_night`, in pounds. A standard room in the low season with one guest starts at
-# BASE_PRICE; each of the other facts adds or takes away a fixed amount. Lesson 1's model tries to learn these
+# BASE_PRICE; each of the other facts adds or takes away a fixed amount. Step 1.1's model tries to learn these
 # amounts back from the data, so they are written down here to compare with.
 BASE_PRICE = 80.0
 ROOM_EXTRA = {"standard": 0.0, "deluxe": 45.0, "suite": 140.0}
