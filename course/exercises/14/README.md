@@ -44,7 +44,7 @@ prompt: In your own words, which choices in Module 1 were made by people rather 
 answer: The decision threshold, the number of groups k, which features to cluster on, the test share and the seed. They change the result, so they are named and commented in one place where a reviewer can find, question and change them.
 explanation: >-
   A model learns coefficients and centres from data. Everything around it is a decision, and a bare number inside
-  a function hides it. Step 2.1 adds more such choices, in how features are prepared.
+  a function hides it. The planned lesson on feature preparation adds more such choices, in how features are prepared.
 ```
 
 ## Further reading
@@ -52,4 +52,4 @@ explanation: >-
 - [The scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html): the official guide to every model and measure in this module, with examples.
 - [Model evaluation in scikit-learn](https://scikit-learn.org/stable/modules/model_evaluation.html): the full list of measures for regression and classification, and when each fits.
 - [Clustering in scikit-learn](https://scikit-learn.org/stable/modules/clustering.html): k-means and the other clustering methods, with a comparison of what each is good at.
-- [Common pitfalls and recommended practices](https://scikit-learn.org/stable/common_pitfalls.html): scaling, leakage and other mistakes, which step 2.1 takes on.
+- [Common pitfalls and recommended practices](https://scikit-learn.org/stable/common_pitfalls.html): scaling, leakage and other mistakes, which the planned lesson on feature preparation takes on.

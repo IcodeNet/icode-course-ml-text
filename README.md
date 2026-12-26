@@ -20,14 +20,14 @@ The examples follow an invented hotel, called Harbour View Hotel, its bookings, 
 | 1.1 | Regression: predict a booking's price | A linear model, a baseline, mean absolute error and R squared | A price model measured against a no-model guess | Written |
 | 1.2 | Classification and its metrics | Accuracy, precision, recall and the decision threshold | A cancellation model, and the metrics written by hand | Written |
 | 1.3 | Clustering guests into groups | k-means, scaling and the silhouette score | Groups of guests, profiled and named | Written |
-| 2.1 | Feature preparation and leakage | Encoding, scaling and pipelines; how a test can lie | A pipeline that fits on training data only | Coming next |
-| 2.2 | Serve a model as a small API | Saving a model and answering requests | A local API that predicts a cancellation | Coming next |
-| 3.1 | Named entity recognition on invented emails | Finding names, places and dates with spaCy | Facts pulled out of booking emails | Coming next |
-| 3.2 | Sentiment on invented reviews | Text as features, and a sentiment classifier | A review classifier with its metrics | Coming next |
-| 3.3 | Summaries with a faithfulness check | What a summary may and may not say | A check that flags claims not in the source | Coming next |
-| 3.4 | Classic model or language model? | Cost, speed, accuracy and control | A side-by-side comparison on one task | Coming next |
+| – | Feature preparation and leakage | Encoding, scaling and pipelines; how a test can lie | A pipeline that fits on training data only | Coming next |
+| – | Serve a model as a small API | Saving a model and answering requests | A local API that predicts a cancellation | Coming next |
+| – | Named entity recognition on invented emails | Finding names, places and dates with spaCy | Facts pulled out of booking emails | Coming next |
+| – | Sentiment on invented reviews | Text as features, and a sentiment classifier | A review classifier with its metrics | Coming next |
+| – | Summaries with a faithfulness check | What a summary may and may not say | A check that flags claims not in the source | Coming next |
+| – | Classic model or language model? | Cost, speed, accuracy and control | A side-by-side comparison on one task | Coming next |
 
-The # column is the step number that the workshop shows: the module, a dot, and the step's place in the module. Numbers for planned lessons follow the module plan and are confirmed when each is written. Each module ends with a recap step: [Module 0's](course/exercises/04/README.md) is step 0.2 and [Module 1's](course/exercises/14/README.md) is step 1.4. Each goes back over what each step solved and what changes in production, and has no hands-on.
+The # column is the step number that the workshop shows: the module, a dot, and the step's place in the module. Planned lessons get theirs when they are written. Each module ends with a recap step: [Module 0's](course/exercises/04/README.md) is step 0.2 and [Module 1's](course/exercises/14/README.md) is step 1.4. Each goes back over what each step solved and what changes in production, and has no hands-on.
 
 ## Where this course fits
 

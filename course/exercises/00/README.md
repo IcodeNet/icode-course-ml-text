@@ -39,9 +39,9 @@ Modules 0 and 1 are written. Modules 2 and 3 are planned.
 
 **Two ways to learn.** Regression and classification are **supervised** learning: every training example comes with its label, as if a supervisor had marked the answers. Clustering is **unsupervised**: there are no answers, and the model looks for examples that are alike. The first question to ask about any task is therefore what its answer looks like: a number, one of a few labels, or groups that nobody has named yet.
 
-**Training and testing.** A model is only useful if it works on bookings it has not seen. So every lesson keeps some rows back: it trains on about 70% of the bookings (the **training set**) and measures on the other 30% (the **test set**). A model that is excellent on its training set and poor on its test set has learnt the examples by heart, which is called **overfitting**. Step 2.1 shows how a test can still fool you, through **leakage**: information from the answer sneaking into the features.
+**Training and testing.** A model is only useful if it works on bookings it has not seen. So every lesson keeps some rows back: it trains on about 70% of the bookings (the **training set**) and measures on the other 30% (the **test set**). A model that is excellent on its training set and poor on its test set has learnt the examples by heart, which is called **overfitting**. The planned lesson on feature preparation shows how a test can still fool you, through **leakage**: information from the answer sneaking into the features.
 
-**Text is data too.** Steps 3.1 to 3.3 work on invented emails and reviews. **Named entity recognition** (NER) finds names, places and dates in text. **Sentiment analysis** labels a text as positive or negative, which is classification on words. A **summary** shortens a text, and a **faithfulness check** tests that the summary says nothing the source does not. Each of these is either a classic model or a language model, and step 3.4 compares them on cost, speed and accuracy.
+**Text is data too.** The planned lessons of Module 3 work on invented emails and reviews. **Named entity recognition** (NER) finds names, places and dates in text. **Sentiment analysis** labels a text as positive or negative, which is classification on words. A **summary** shortens a text, and a **faithfulness check** tests that the summary says nothing the source does not. Each of these is either a classic model or a language model, and the last planned lesson compares them on cost, speed and accuracy.
 
 **Where this course fits.** An AI engineer builds products on top of models, and the right model is often not the biggest one. This course sits on the path to becoming an AI engineer:
 
@@ -123,7 +123,7 @@ cd .workshop/tracks/python/playgrounds/00
 python main.py
 ```
 
-On Windows, activate with `.venv\Scripts\activate`. Two questions are regression, two are classification and one is clustering. **Experiment:** add the question `"Will this guest leave a positive review?"` to `QUESTIONS` with the answer `"one of a few labels"` and run it again. It is classification, on text this time, and step 3.2 builds it.
+On Windows, activate with `.venv\Scripts\activate`. Two questions are regression, two are classification and one is clustering. **Experiment:** add the question `"Will this guest leave a positive review?"` to `QUESTIONS` with the answer `"one of a few labels"` and run it again. It is classification, on text this time, and the planned lesson on sentiment builds it.
 
 ## Recap and next
 

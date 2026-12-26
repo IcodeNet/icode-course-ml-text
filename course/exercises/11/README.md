@@ -10,7 +10,7 @@ This lesson trains the simplest regression model, a straight-line one, and asks 
 
 **The data.** `course_support/bookings.py` makes 2,000 invented bookings with a fixed seed, so everyone gets the same rows. Each booking has five facts: `lead_time_days` (how many days ahead it was made), `nights`, `guests`, `room_type` ("standard", "deluxe" or "suite") and `season` ("low", "shoulder" or "high"). It also has the answer this lesson predicts, `price_per_night` in pounds. `split` keeps 600 bookings (30%) back as the test set and trains on the other 1,400.
 
-**Words become numbers.** A model works on numbers, and "deluxe" is a word. `Bookings.features()` turns each word column into **one-hot** columns: `room_deluxe` is 1 for a deluxe room and 0 otherwise, and `room_suite` is 1 for a suite. A standard room has 0 in both, so it is the starting point that the others are compared with. Season works the same way. That gives seven numeric features, listed in `FEATURES`. Step 2.1 covers preparing features in depth.
+**Words become numbers.** A model works on numbers, and "deluxe" is a word. `Bookings.features()` turns each word column into **one-hot** columns: `room_deluxe` is 1 for a deluxe room and 0 otherwise, and `room_suite` is 1 for a suite. A standard room has 0 in both, so it is the starting point that the others are compared with. Season works the same way. That gives seven numeric features, listed in `FEATURES`. The planned lesson on feature preparation covers it in depth.
 
 **Linear regression.** A [linear regression](https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares) predicts the price as a starting amount plus a fixed amount for each unit of each feature:
 

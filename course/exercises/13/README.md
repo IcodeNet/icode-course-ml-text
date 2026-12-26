@@ -96,4 +96,4 @@ Without scaling, one group holds 1,518 of the 2,000 bookings and agreement with 
 
 ## Recap and next
 
-You found groups with no labels, saw that scaling decides what "alike" means, turned groups into readable profiles, and compared a chosen k with the silhouette score. **Next:** the recap goes back over Module 1, and step 2.1 shows how preparing features carelessly can make a test lie.
+You found groups with no labels, saw that scaling decides what "alike" means, turned groups into readable profiles, and compared a chosen k with the silhouette score. **Next:** the recap goes back over Module 1, and the planned lesson on feature preparation shows how preparing features carelessly can make a test lie.
