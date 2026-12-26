@@ -1,6 +1,6 @@
 # Recap: what we learned
 
-Module 0 started from questions that Harbour View Hotel wants answered and sorted them by the shape of their answer: a number, one of a few labels, or groups that nobody has named yet. That shape decides the kind of task, and the kind of task decides the model and how it is measured.
+Module 0 starts from questions that Harbour View Hotel wants answered and sorts them by the shape of their answer: a number, one of a few labels, or groups that nobody has named yet. That shape decides the kind of task, and the kind of task decides the model and how it is measured.
 
 There is no hands-on in this step. `notes.md` is yours to fill in.
 
